@@ -28,7 +28,17 @@ git checkout master
 git checkout -b feature/dialog
 ```
 - automatically you will be in the new branch
+##### Create branch using Visual code
+- you can install visual code from [here](https://code.visualstudio.com/)
+- after opening the repository directory with visual code.
+- from left button corner you will see current branch
 
+![image](https://user-images.githubusercontent.com/16289510/84484156-07479580-aca3-11ea-9ffa-6a5300b8fcc1.png)
+
+- press on it and select base branch `master`.
+- press again and select `+ Create new branch...`.
+- write you branch name `feature/dialog`
+- and press `Enter`.
 ### Step 2 - Implement the code and create commit
 - write your code and be careful about changing the files.
 - only work on the files related to **(complete)** your issue.
@@ -46,15 +56,29 @@ write commit
 git commit -m"your message here"
 ```
 you can commit multiple times, until you finish the issue.
+##### Create commit using Visual code
+- from this menu
+
+![image](https://user-images.githubusercontent.com/16289510/84483642-50e3b080-aca2-11ea-935a-85df0b6f7eaa.png)
+- write the commit in the input
+
+![image](https://user-images.githubusercontent.com/16289510/84483723-72449c80-aca2-11ea-90e0-881ad59dfd72.png)
+- then press 
+![image](https://user-images.githubusercontent.com/16289510/84483790-88eaf380-aca2-11ea-80ab-46b4f6ea0f0e.png)
 
 ### Step 3 - Push  the work to the server
 - after finish the work and commit.
 - you must to push the changes to the server
-##### Create push using Git bash
+##### Push using Git bash
 - apply this command
 ```
 git push
 ```
+##### Push using Visual code
+- from menu
+
+![image](https://user-images.githubusercontent.com/16289510/84483963-c18acd00-aca2-11ea-9cb0-b4f33f034c93.png)
+
 ### Step 4 - Create pull request
 - after pushing to the server
 - go to your repository on GitHub web site.
